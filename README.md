@@ -15,3 +15,14 @@ Open Actions → Build Nexro TV Launcher APK → Run workflow. Download the APK 
 
 ## Pairing
 The website and launcher use a PIN-paired local bridge on port 8765. Both devices should be on the same Wi-Fi. HTTPS GitHub Pages to an HTTP LAN bridge can be blocked by browser security; use a browser that permits local-network access or a secure local bridge.
+
+---
+
+## Ownership and credits
+
+- **Project owner / creator:** Shiva Putti
+- **GitHub:** [@puttishiva147](https://github.com/puttishiva147)
+- **Repository:** [puttishiva147/NexroTV-](https://github.com/puttishiva147/NexroTV-)
+- **Documentation reviewed:** 15 November 2026
+
+Repository creation time and latest source update are maintained by GitHub repository metadata and commit history. The documentation review date above is not a substitute for either timestamp. Third-party libraries, APIs, trademarks and platform components retain their respective owners' rights and licence terms.
