@@ -1,4 +1,5 @@
 name: Build Nexro TV Launcher APK
+# Refresh APK export against current main source.
 on:
   workflow_dispatch:
   push:
