@@ -1,5 +1,8 @@
 name: Build Nexro TV Launcher APK
 # Refresh APK export against current main source.
+permissions:
+  contents: write
+
 on:
   workflow_dispatch:
   push:
@@ -26,3 +29,17 @@ jobs:
         with:
           name: nexro-tv-launcher-debug-apk
           path: android/app/build/outputs/apk/debug/app-debug.apk
+      - name: Publish standalone APK for AppKart
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: appkart-latest
+          name: Nexro TV — Latest APK
+          body: |
+            Latest debug APK built from the repository source.
+            This is a debug-signed build, not a production-signed release.
+          prerelease: true
+          draft: false
+          make_latest: false
+          overwrite_files: true
+          files: |
+            android/app/build/outputs/apk/debug/app-debug.apk
