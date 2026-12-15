@@ -30,9 +30,8 @@ Repository creation time and latest source update are maintained by GitHub repos
 ---
 
 <div align="center">
-  <img src="STG-logo.svg" alt="Shiva Technologies Group (STG) official wordmark" width="240" />
-  <p><strong>Developed &amp; Maintained by Shiva Technologies Group (STG)</strong></p>
-  <p>This project is part of the STG product portfolio. Its product identity, technical scope, licence, and third-party attributions remain as documented above.</p>
+  <a href="https://shiva-technologies-group.vercel.app/"><img src="STG-logo.svg" alt="Shiva Technologies Group" width="140" /></a>
+  <p><sub>Developed by Shiva Technologies Group (STG)</sub></p>
 </div>
 
 
