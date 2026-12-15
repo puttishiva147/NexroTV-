@@ -1,9 +1,5 @@
 # Nexro TV
 
-<p align="center">
-  <a href="https://shiva-technologies-group.vercel.app/"><img src="https://img.shields.io/badge/Explore%20STG-Official%20Website-C9A96E?style=for-the-badge&labelColor=111111" alt="Explore Shiva Technologies Group" /></a>
-</p>
-
 Separate deliverables in this repository:
 
 - `website/`: static Nexro Remote AI website, deployed using GitHub Pages.
