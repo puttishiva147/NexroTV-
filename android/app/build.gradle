@@ -33,3 +33,26 @@ dependencies {
     implementation "androidx.tv:tv-foundation:1.0.0"
     implementation "androidx.datastore:datastore-preferences:1.1.1"
 }
+
+
+def persistentStoreFile = System.getenv('ANDROID_KEYSTORE_PATH')
+def persistentStorePassword = System.getenv('ANDROID_KEYSTORE_PASSWORD')
+def persistentKeyAlias = System.getenv('ANDROID_KEY_ALIAS')
+def persistentKeyPassword = System.getenv('ANDROID_KEY_PASSWORD')
+def hasPersistentDebugSigning = persistentStoreFile && persistentStorePassword && persistentKeyAlias && persistentKeyPassword && file(persistentStoreFile).isFile
+
+android {
+    if (hasPersistentDebugSigning) {
+        signingConfigs {
+            persistentDebug {
+                storeFile file(persistentStoreFile)
+                storePassword persistentStorePassword
+                keyAlias persistentKeyAlias
+                keyPassword persistentKeyPassword
+            }
+        }
+        buildTypes {
+            debug { signingConfig signingConfigs.persistentDebug }
+        }
+    }
+}
